@@ -6,7 +6,7 @@
 
 An open-source, self-hosted crypto-payment service. Your cryptos, your data, your control — no tracking, no ads, no subscription fees.
 
-[Docs](https://cryptopayserver.gitbook.io/cryptopayserver)
+[Docs](https://docs.cryptopayserver.online)
 
 Official documentation, including product usage information and feature descriptions.
 
